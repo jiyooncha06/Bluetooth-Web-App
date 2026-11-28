@@ -23,6 +23,44 @@
   button.yellow { background: #ffda70; }
   button:disabled { opacity: .45; cursor: default; }
   button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+
+  body {
+    min-height: 100svh;
+    color: #f8faff;
+    color-scheme: dark;
+    background: radial-gradient(ellipse at 18% 14%, #6d58b5, transparent 52%),
+      radial-gradient(ellipse at 84% 85%, #186b76, transparent 50%),
+      radial-gradient(ellipse at 77% 12%, #493069, transparent 44%), #111528;
+  }
+  main {
+    border: 1px solid #ffffff52;
+    border-radius: 28px;
+    background: linear-gradient(145deg, #42466a, #202b48);
+    box-shadow: 0 24px 65px #080c2399, inset 0 1px #ffffff30;
+  }
+  @supports ((backdrop-filter: blur(18px)) or (-webkit-backdrop-filter: blur(18px))) {
+    main {
+      background: linear-gradient(145deg, #ffffff29, #ffffff12 58%, #13263f48);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+  }
+  h1 { letter-spacing: -.045em; }
+  p { color: #e5ebfc; }
+  #status { min-height: 0; padding: 11px 14px; border: 1px solid #e6ebff32;
+    border-radius: 13px; background: #11163168; }
+  #result:empty { display: none; }
+  section { border-top-color: #ffffff33; }
+  .row { gap: 10px; }
+  button { flex: 1 1 112px; min-height: 48px; border: 1px solid #a9f4e987;
+    border-radius: 13px; background: linear-gradient(145deg, #9df9dd40, #5ce6d21c);
+    box-shadow: inset 0 1px #ffffff28; color: #e6fff7; }
+  button.neutral { color: #eff2ff; border-color: #e4eaff53; background: #e4eaff1b; }
+  button.red { color: #ffe3eb; border-color: #ff9eb57a; background: #ff709938; }
+  button.yellow { color: #fff1cd; border-color: #ffdb8580; background: #ffc75a30; }
+  button:enabled:hover { box-shadow: inset 0 0 0 100px #ffffff13; }
+  button:enabled:active { box-shadow: inset 0 2px 8px #10152880; }
+  button:disabled { opacity: .65; }
 </style>
 <main>
   <h1>ESP32 LED 제어</h1>
